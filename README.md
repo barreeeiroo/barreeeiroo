@@ -73,15 +73,16 @@ Software engineer building distributed systems at Stripe. Co-founded [Kodular](h
 ### Open Source Contributions
 
 **MIT App Inventor** - ongoing contributor since GSoC 2020:
+[Animated GIF Support](https://github.com/mit-cml/appinventor-sources/pull/3884) ·
+[Component Hydration](https://github.com/mit-cml/appinventor-sources/pull/3887) ·
+[Sanitize Gallery Imports](https://github.com/mit-cml/appinventor-sources/pull/3921) ·
 [Undo/Redo in Designer](https://github.com/mit-cml/appinventor-sources/pull/3766) ·
 [Modularized Storage](https://github.com/mit-cml/appinventor-sources/pull/3572) ·
 [Remote Storage outside GAE](https://github.com/mit-cml/appinventor-sources/pull/3534) ·
-[Temp Files Cleanup](https://github.com/mit-cml/appinventor-sources/pull/3552) ·
-[Buildserver Auth](https://github.com/mit-cml/appinventor-sources/pull/3471) ·
-[Timezone Support](https://github.com/mit-cml/appinventor-sources/pull/1966) ·
 [Android App Bundles (GSoC)](https://github.com/mit-cml/appinventor-sources/pull/2237)
 
 **Other notable contributions:**
+[johanohly/AirTrail](https://github.com/johanohly/AirTrail/pull/804) ·
 [firefly-iii/data-importer](https://github.com/firefly-iii/data-importer/pull/1122) ·
 [ebean-orm/ebean-agent](https://github.com/ebean-orm/ebean-agent/pull/231) ·
 [aws-powertools](https://github.com/aws-powertools/powertools-lambda-python/pull/2925) ·
