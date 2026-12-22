@@ -1,5 +1,5 @@
 <h1 align="center">Diego Barreiro Pérez</h1>
-<h3 align="center">Software Engineer @ Amazon · Co-founder of Kodular</h3>
+<h3 align="center">Software Engineer @ Stripe · Co-founder of Kodular</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Dublin,_Ireland-000?style=flat&logo=google-maps&logoColor=white" alt="Dublin, Ireland" />
@@ -9,7 +9,7 @@
 
 ### About Me
 
-Software engineer building distributed systems at Amazon. Co-founded [Kodular](https://www.kodular.io), a no-code Android development platform with 2M+ apps created. Long-time open source contributor to [MIT App Inventor](https://github.com/mit-cml/appinventor-sources) - GSoC 2020 student, GSoC 2023-2024 mentor, and [FOSDEM](https://fosdem.org) speaker in 2023 & 2024. I also build the tech behind [SantYaGo10K](https://www.santyago10k.run), an annual night race through Santiago de Compostela, and the digital platform for [Protección Civil](https://proteccioncivil.sdc.gal) Santiago de Compostela.
+Software engineer building distributed systems at Stripe. Co-founded [Kodular](https://www.kodular.io), a no-code Android development platform with 2M+ apps created. Long-time open source contributor to [MIT App Inventor](https://github.com/mit-cml/appinventor-sources) - GSoC 2020 student, GSoC 2023-2024 mentor, and [FOSDEM](https://fosdem.org) speaker in 2023 & 2024. I also build the tech behind [SantYaGo10K](https://www.santyago10k.run), an annual night race through Santiago de Compostela, and the digital platform for [Protección Civil](https://proteccioncivil.sdc.gal) Santiago de Compostela.
 
 <p align="center">
   <img src="https://img.shields.io/badge/GSoC-Student_'20_·_Mentor_'23_&_'24-fbbc04?style=flat&logo=google&logoColor=white" alt="Google Summer of Code" />
